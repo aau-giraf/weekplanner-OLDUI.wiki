@@ -1,8 +1,8 @@
-![Header](https://knightsofacademia.com/bulletin/wp-content/uploads/2018/08/images.png)
+
 
 | **Name** | **Icon** | **Description** | 
 |------|------|-------------|
-| Save |  | Saves changes made |
+| Save |  | Saves changes made |
 | Settings |  | Accesses the settings menu |
 | Change mode |  | Changes between guardian and citizen mode |
 | Add |  | Adds a new instance of an object |
