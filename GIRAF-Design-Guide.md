@@ -1,8 +1,8 @@
-
+![Alt text](https://fontawesome.com/463f9c4f-b23c-47c7-aebe-0d607eb19ec1?sanitize=true)
 
 | **Name** | **Icon** | **Description** | 
 |------|------|-------------|
-| Save |  | Saves changes made |
+| Save |  | Saves changes made |
 | Settings |  | Accesses the settings menu |
 | Change mode |  | Changes between guardian and citizen mode |
 | Add |  | Adds a new instance of an object |
