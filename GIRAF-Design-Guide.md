@@ -1,4 +1,4 @@
 
-| Icon | Name | Description | 
+| **Name** | **Icon** | **Description** | 
 |------|------|-------------|
-| asd | Save | saves stuff |
+| Save | <i class="fas fa-cog"></i> | saves stuff |
