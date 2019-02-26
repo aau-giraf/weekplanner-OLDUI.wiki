@@ -19,3 +19,7 @@
 | BurgerMenu | | Opens the side menu |
 | Home | | Returns user to the overview of the weekplan |
 | AddTimer | | Adds a new timer to object |
+| NotSynced | | Indicates that the current object is not syncronized |
+| Synced | | Indicates that the current object is syncronized |
+| Undo | | Reverts latest action |
+| Redo | | Reverts an undo to previous state |
