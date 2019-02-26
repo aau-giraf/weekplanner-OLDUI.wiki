@@ -2,12 +2,12 @@
 |------|------|-------------|
 | Save |  | Saves changes made |
 | Settings |  | Accesses the settings menu |
-| Change mode |  | Changes between guardian and citizen mode |
+| ChangeMode |  | Changes between guardian and citizen mode |
 | Add |  | Adds a new instance of an object |
 | Delete |  | Deletes selected instances of an object |
 | Edit | | Edits the given object |
 | Profile |  | Goes to the users profile |
-| Profile settings |  | Goes to the users profile settings |
+| ProfileSettings |  | Goes to the users profile settings |
 | Back |  | Returns the user to the previous page |
 | Checkmark |  | Can be used for when a task is completed by a citizen |
 | Log out |  | Signs out the current user and sign into another account | 
@@ -16,4 +16,5 @@
 | Copy |  | Indicates that an instance of some object can be copied |
 | Search |  | Indicates that it is possible to search for something |
 | Help|  | Opens a help menu |
-| Burger menu | | Opens the side menu |
+| BurgerMenu | | Opens the side menu |
+| Home | | Returns user to the overview of the weekplan |
