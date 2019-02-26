@@ -6,6 +6,7 @@
 | Change mode |  | Changes between guardian and citizen mode |
 | Add |  | Adds a new instance of an object |
 | Delete |  | Deletes selected instances of an object |
+| Edit | | Edits the given object |
 | Profile |  | Goes to the users profile |
 | Profile settings |  | Goes to the users profile settings |
 | Back |  | Returns the user to the previous page |
