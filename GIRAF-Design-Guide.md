@@ -18,3 +18,4 @@
 | Help|  | Opens a help menu |
 | BurgerMenu | | Opens the side menu |
 | Home | | Returns user to the overview of the weekplan |
+| AddTimer | | Adds a new timer to object |
