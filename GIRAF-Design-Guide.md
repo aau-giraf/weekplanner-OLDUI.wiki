@@ -4,7 +4,7 @@ If a new icon is added, it should be added to this table.
 
 | **Name** | **Icon** | **Description** | 
 |------|------|-------------|
-| Save |  | Saves changes made |
+| Save | [Save](!https://github.com/encharm/Font-Awesome-SVG-PNG/blob/master/black/svg/save.svg) | Saves changes made |
 | Settings |  | Accesses the settings menu |
 | ChangeMode |  | Changes between guardian and citizen mode |
 | Add |  | Adds a new instance of an object |
