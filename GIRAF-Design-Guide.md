@@ -16,3 +16,4 @@
 | Copy |  | Indicates that an instance of some object can be copied |
 | Search |  | Indicates that it is possible to search for something |
 | Help|  | Opens a help menu |
+| Burger menu | | Opens the side menu |
