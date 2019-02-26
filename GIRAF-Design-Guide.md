@@ -10,7 +10,7 @@
 | Profile settings |  | Goes to the users profile settings |
 | Back |  | Returns the user to the previous page |
 | Checkmark |  | Can be used for when a task is completed by a citizen |
-| Log out |  | Logs out the current user |
+| Log out |  | Signs out the current user and sign into another account | 
 | Camera |  | Indicates a camera can be used to take pictures or to film a video |
 | Cancel |  | Cancels whatever the user is doing |
 | Copy |  | Indicates that an instance of some object can be copied |
