@@ -6,7 +6,8 @@ If a new icon is added, it should be added to this table.
 |------|------|-------------|
 | Save | save | Saves changes made |
 | Settings | cog | Accesses the settings menu |
-| ChangeMode |  | Changes between guardian and citizen mode |
+| ChangeToCitizen |  | Changes from guardian to citizen mode |
+| ChangeToGuardian |  | Changes from citizen to guardian mode |
 | Add | plus-square | Adds a new instance of an object |
 | Delete | trash-alt | Deletes selected instances of an object |
 | Edit | edit | Edits the given object |
