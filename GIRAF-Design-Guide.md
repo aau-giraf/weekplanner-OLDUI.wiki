@@ -18,14 +18,14 @@ If a new icon is added, it should be added to this table.
 | Edit | ![edit](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/edit.png)| Edits the given object |
 | Help | ![help](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/help.png)  | Opens a help menu |
 | Home | ![home](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/home.png) | Returns user to the overview of the weekplan |
-| Log in | | Brings the user to the login page |
+| Log in | TBD | Brings the user to the login page |
 | Log out | ![LogOut](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/logout.png) | Signs out the current user and sign into another account |
-| NotSynced | | Indicates that the current object is not syncronized |
+| NotSynced | TBD | Indicates that the current object is not syncronized |
 | Profile | ![profile](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/profile.png) | Goes to the users profile |
 | ProfileSettings | ![ProfileSettings](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/profileSettings.png) | Goes to the users profile settings |
 | Redo | ![redo](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/redo.png) | Reverts an undo to previous state |
 | Save | ![Save](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/save.png) | Saves changes made |
 | Search | ![search](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/search.png)| Indicates that it is possible to search for something |
 | Settings | ![Settings](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/settings.png) | Accesses the settings menu |
-| Synced | | Indicates that the current object is syncronized |
+| Synced | TBD | Indicates that the current object is syncronized |
 | Undo | ![undo](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/undo.png)| Reverts latest action |
