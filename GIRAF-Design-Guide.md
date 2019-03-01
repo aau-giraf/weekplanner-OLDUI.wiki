@@ -18,7 +18,7 @@ If a new icon is added, it should be added to this table.
 | Edit | ![edit](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/edit.png)| Edits the given object |
 | Help | ![help](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/help.png)  | Opens a help menu |
 | Home | ![home](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/home.png) | Returns user to the overview of the weekplan |
-| Log in | TBD | Brings the user to the login page |
+| Log in | TBD | Logs in the given user, if credentials are correct |
 | Log out | ![LogOut](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/logout.png) | Signs out the current user and sign into another account |
 | NotSynced | TBD | Indicates that the current object is not syncronized |
 | Profile | ![profile](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/profile.png) | Goes to the users profile |
