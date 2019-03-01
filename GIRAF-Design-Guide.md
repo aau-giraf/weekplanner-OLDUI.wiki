@@ -4,7 +4,7 @@ If a new icon is added, it should be added to this table.
 
 | **Name** | **FA Icon** | **Description** |
 |------|------|-------------|
-| Save | save | Saves changes made |
+| Save | ![Save](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/save.png) | Saves changes made |
 | Settings | cog | Accesses the settings menu |
 | ChangeToCitizen |  | Changes from guardian to citizen mode |
 | ChangeToGuardian |  | Changes from citizen to guardian mode |
