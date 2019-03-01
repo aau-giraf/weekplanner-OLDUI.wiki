@@ -22,9 +22,9 @@ If a new icon is added, it should be added to this table.
 | NotSynced | | Indicates that the current object is not syncronized |
 | Profile | ![profile](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/profile.png) | Goes to the users profile |
 | ProfileSettings | ![ProfileSettings](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/profileSettings.png) | Goes to the users profile settings |
-| Undo | ![undo](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/undo.png)| Reverts latest action |
 | Redo | ![redo](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/redo.png) | Reverts an undo to previous state |
 | Save | ![Save](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/save.png) | Saves changes made |
 | Search | ![search](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/search.png)| Indicates that it is possible to search for something |
 | Settings | ![Settings](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/settings.png) | Accesses the settings menu |
 | Synced | | Indicates that the current object is syncronized |
+| Undo | ![undo](https://github.com/sw-bachelor/sw6/blob/develop/Icons%20GIRAF/35x35px/undo.png)| Reverts latest action |
