@@ -1,1 +1,1 @@
-© The GIRAF Organization at AAU
+© *The GIRAF Organization at AAU*
