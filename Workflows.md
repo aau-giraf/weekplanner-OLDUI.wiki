@@ -18,6 +18,7 @@ This workflow can only be run by members of the *Release-Group* in the GIRAF org
 The workflow starts by setting the environment to staging (ST), where it will run the following tests:
 - Integration tests
 - End-to-end tests
+
 By running these tests it verifies that every component works together as expected. After this it will build and run the application on Android and IOS, and thereby verify that it works on the two targeted platforms. When the application has been verified the environment for the release branch is set to production (PROD).
 
 ## End-to-end tests
