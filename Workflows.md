@@ -1,7 +1,7 @@
 The weekplanner has several different workflows, which are making sure that everything is running smoothly in the repository. The current workflows are:
 # Development workflow
 *Verifies that each new component runs properly* \
-**When:** \ 
+**When:** \
 A pull-request is created, and new commits are made to the branch \
 **By who:** \
 This workflow can be run by anyone, who has access to the repository \
