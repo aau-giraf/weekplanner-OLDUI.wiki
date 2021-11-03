@@ -18,6 +18,7 @@ Inorder to use your version of the web-api please follow these steps:
 4. Change *environments.dev.json* to *environments.local.json*
 
 If you are using an IOS emulator, please proceed with the following steps:
+
 5. Go to the *assets* folder and locate the *environments.local.json*-file
 6. Find line 2 (it should look like *"SERVER_HOST": "http://10.0.2.2:5000",*)
 7. Change *10.0.2.2* to *localhost*
