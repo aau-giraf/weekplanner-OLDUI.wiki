@@ -18,13 +18,13 @@ Inorder to further your knowledge about the repository and how to use it when de
 For this repository pull-requests are created whenever a feature needs to be merged with the develop-branch. For each pull-request you will need two people from your semester to approve your code. 
 > These reviewers will be added automatically if you followed this [Github setup guide](https://github.com/aau-giraf/.github/blob/main/wiki/about/github.md)
 
-*If you wanna learn more general information about pull-requests and issues please see the following guide: *
+*If you wanna learn more general information about pull-requests and issues please see the following guide: [Github setup guide](https://github.com/aau-giraf/.github/blob/main/wiki/about/github.md)*
 
 ## Creation
 When creating a pull-request it will by default use the PR-template in the .github repository. Inorder to make it easier for the reviewers to see what you created, please fill out the template.
 > For ease please link the concerned issue in the "fixes"-mark in the template
 
-*If you wish to edit the default template it can be found here: [PR template](https://github.com/aau-giraf/.github/tree/main/.github)
+*If you wish to edit the default template it can be found here: [PR template](https://github.com/aau-giraf/.github/tree/main/.github)*
 
 ## Review
 When reviewing a pull-request please copy the following review-template into a comment in the pull-request, and use it as a guideline to whether or not you should approve a given pull-request.
