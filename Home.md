@@ -5,9 +5,9 @@ The weekplanner repository is the frontend part of the project, which connects w
 Inorder to further your knowledge about the repository and how to use it when developing, please feel free to read the following information.
 
 # Repository setup
-- [Setting up local development](Local_development.md)
-- [Using the workflows](Workflows.md)
-- [Environments](Environment.md)
+- [Setting up local development](https://github.com/aau-giraf/weekplanner/wiki/Local-development)
+- [Using the workflows](https://github.com/aau-giraf/weekplanner/wiki/Workflows)
+- [Environments](https://github.com/aau-giraf/weekplanner/wiki/Environment)
 
 ## Guidelines for repository
 - Hvad ligger der i de forskellige mapper?
