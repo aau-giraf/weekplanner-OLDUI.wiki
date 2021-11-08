@@ -68,6 +68,7 @@ When reviewing a pull-request please copy the following review-template into a c
 - [ ] The tests cover the full functionality. i.e., the tests fail if some of the requested functionality is missing
 
 ## Functionality
+
 For this part, open the app, and check the following:
 - [ ] The features that the code claims to implement, are actually implemented
 - [ ] The feature does not appear buggy
