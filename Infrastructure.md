@@ -31,11 +31,15 @@ For a developer/operations/server responsible to be able to access the nodes on 
 In order to allow separation between services which can be reversed proxyed to fromm NGINX we have created a frontend and backend network related to the deployment of a service configuration (docker-compose). 
 
 # Future works
-- [ ] Introduce an additional manager node to conform to the recommended specification for a Swarm deployment.
+- [ ] Reliability/availability/scalability concern: Introduce an additional manager node to conform to the recommended specification for a Swarm deployment, right now we dont have manager redudancy, we require an odd number of managers in order to maintain quorum when a manager is down.
+- [ ] Security concern: The nodes hosting the managers within the Swarm are also the ones publicly available, this means that an outside attacker can target the complete deployment of the Swarm, I recommend making the managers only avaible internally and then allow the Swarm to automatically route traffic from worker nodes to the correct service (NGINX in the current configuration as it is the reverse proxy), this is what Docker Swarm was created for.
 - [ ] Introduce some service like Watchtower to enable Continous Deployment upon version releases.
-- [ ] Make a switch from NGINX to Traefik personally it is much better and easier to understand the configuration for.
+- [ ] Switch from NGINX to Traefik, personally it is much better and easier to understand the configuration for and there is less configuration for specific deployments, resulting in a deployment which can be used both for development and production without any specific changes (less configuration and code the better - in some cases, but most).
 
 # Images
+The following section contains various images on the topic, these are included because GitHub Wiki and upload of images does not work. The way they are uploaded is by starting (without making it public or creating it) an issue, then uploading the images and using their URL.  
+
+Some of the images within this section have not been covered as of yet, because they are mostly regarding the Portainer Interface, which is constantly evolving and not very interesting. Hovering over the images gives an idea of what I believe are the most important aspects of the Swarm.
 ## Portainer containers
 ![portainer_containers](https://user-images.githubusercontent.com/58144556/152691452-5f5c6a65-7c2f-43c6-8e0f-54d8c1d85816.png)
 ## Portainer deployments
