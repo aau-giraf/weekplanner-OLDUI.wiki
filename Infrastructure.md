@@ -2,11 +2,13 @@ This page will describe the overall structure of the infrastructure on which the
 
 # Docker Swarm
 ![swarm-diagram](https://user-images.githubusercontent.com/58144556/152691387-20fe4f23-a556-4123-9334-66b992e7930e.png)
-Docker Swarm is a container orchestration tool, used to manage container deployment across multiple physical or virtual node spanning one or more networks, with secure mTLS container communication. 
+Docker Swarm is a container orchestration tool, used to manage container deployment across multiple physical or virtual node spanning one or more networks, with secure mTLS container communication. A simplified overview of the inner workings making this work: One or more manager nodes listens gossip on a shared communication line, based on these observations the managers make certain decisions in order to ensure that the Swarm follows the service deployment specifications, such as ensuring the correct amount of NGINX Reverse Proxies and such. With this kind of architecture where we have managers and workers allows us to have fault tolerant and self balancing systems, however this can only be "ensured" iff, there is a [quorum](https://docs.docker.com/engine/swarm/admin_guide/#add-manager-nodes-for-fault-tolerance) of manager nodes running in the Swarm. As a note, one must remember that the managers also acts as workers, if they have the available resources.  
 
 # Infrastructure overview
-![giraf-server](https://user-images.githubusercontent.com/58144556/152690960-feead410-1668-451c-81b2-fcab662e0a75.png)
-The image above is the overall network structure hosted by ITS, consisting of a total of six nodes. On the image we can see a total five ends: Services, GitHub Container registry (ghcr), Network File System (NFS), Developer, Active Directory (AD).  
+![giraf-server](https://user-images.githubusercontent.com/58144556/152690960-feead410-1668-451c-81b2-fcab662e0a75.png)  
+The image above is the overall network structure hosted by ITS representing (without network specific nodes, such as routers) the Swarm nodes, consisting of a total of six nodes. On the image we can see a total five "ends": Services, GitHub Container registry (ghcr), Network File System (NFS), Developer, Active Directory (AD).  The two top nodes (Node 00, 01) are both manager nodes, and beneath we have four worker nodes (Node 01, 02, 03, 04), we have intersecting node IDs because they are of different categories; Managers and workers. Additional all nodes have an associated internal IP (In.) which is the IP for the nodes with the ITS network, and the manager nodes have external IPs (Ex.) which are accessible to the outside internet. There are some security concerns and some reliability/availability/scalability concerns regarding the current structure of the network this mentioned in the "Future works".  
+
+The following sections will cover the various ends on the image above.  
 
 ## Services
 The services are published open-source Docker Images on Image distributions site mostly DockerHub. When we are deploying a service like MySQL or NGINX we retrieve it from there. It is then the job of the Docker Swarm to deploy the services on nodes with the required capacity in the form of CPU, mem., and network (Basic htop information statistics).
@@ -25,7 +27,7 @@ Is a system used by ITS (and other enterprise companies OFC), to handle authenti
 For a developer/operations/server responsible to be able to access the nodes on the network (which are not exposed) one has to be on AAU network or VPN to it preferably following the guide provided on AAUs website, and then SSH into a specific node.
 
 # Networks
-![giraf-docker-networks](https://user-images.githubusercontent.com/58144556/152691392-3f0b0bc5-c5c2-4936-be5c-57894c1aad0f.png)
+![giraf-docker-networks](https://user-images.githubusercontent.com/58144556/152691392-3f0b0bc5-c5c2-4936-be5c-57894c1aad0f.png)  
 In order to allow separation between services which can be reversed proxyed to fromm NGINX we have created a frontend and backend network related to the deployment of a service configuration (docker-compose). 
 
 # Future works
